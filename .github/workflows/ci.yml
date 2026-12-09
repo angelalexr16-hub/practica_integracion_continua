@@ -35,4 +35,4 @@ jobs:
           tar -xzf spotbugs-4.10.5.tgz
 
       - name: Ejecutar SpotBugs
-        run: ./spotbugs-4.10.5/bin/spotbugs -textui -effort:max -low out
+        run: ./spotbugs-4.10.5/bin/spotbugs -textui -effort:max -low fuentes
