@@ -3,3 +3,6 @@ Compilar:
 
 Ejecutar:
 	java -cp compilados com.iescastelar.DemoCalculadora
+SpotBugs:
+javac -d bin fuentes/com/iescastelar/*.java
+herramientas/spotbugs-4.10.5/bin/sporbugs -textui -effort:max -low bin
