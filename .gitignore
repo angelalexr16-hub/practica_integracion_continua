@@ -6,3 +6,5 @@ herramientas/spotbugs-4.10.5/
 bin/
 spotbugs-4.9.8*
 compilados/
+junit-platform-console-standalone-*.jar
+compilados_test/
