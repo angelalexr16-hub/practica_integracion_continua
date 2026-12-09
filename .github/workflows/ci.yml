@@ -18,8 +18,8 @@ jobs:
 
       - name: Compilar con javac
         run: |
-          mkdir compilados
-          javac -d compilados fuentes/com/iescastelar/*.java
+          mkdir -p bin
+          javac -d bin fuentes/com/iescastelar/*.java
 
       - name: Descargar Checkstyle
         run: |
@@ -35,4 +35,4 @@ jobs:
           tar -xzf spotbugs-4.10.5.tgz
 
       - name: Ejecutar SpotBugs
-        run: ./spotbugs-4.10.5/bin/spotbugs -textui -effort:max -low bin
+        run: ./spotbugs-4.10.5/bin/spotbugs -textui -effort:max -low out
