@@ -4,3 +4,5 @@ compilados/
 checkstyle-14.5.0-all.jar
 herramientas/spotbugs-4.10.5/
 bin/
+spotbugs-4.9.8*
+compilados/
