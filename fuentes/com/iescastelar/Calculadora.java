@@ -52,7 +52,7 @@ public class Calculadora {
      * @return  el resultado de restar {@code b} a {@code a}
      */
     public Integer restar(Integer a, Integer b) {
-        return a + b; // ERROR INTENCIONADO: debería ser a - b
+        return a - b; // ERROR INTENCIONADO: debería ser a - b
     }
 
     /**
@@ -66,7 +66,7 @@ public class Calculadora {
      *               {@code false} en caso contrario
      */
     public Boolean esPar(Integer numero) {
-        return numero % 2 != 0; // ERROR INTENCIONADO: debería ser == 0
+        return numero % 2 == 0; // ERROR INTENCIONADO: debería ser == 0
     }
 
     /**
@@ -87,11 +87,11 @@ public class Calculadora {
      * @return  una cadena con los dígitos {@code 0} a {@code n - 1} concatenados
      * @see     java.lang.StringBuilder
      */
-    public String concatenarNumeros(Integer n) {
-        String resultado = "";
+        public String concatenarNumeros(Integer n) {
+        StringBuilder resultado = new StringBuilder();
         for (int i = 0; i < n; i++) {
-            resultado = resultado + i; // SpotBugs detectará SBSC
+            resultado.append(i);
         }
-        return resultado;
+        return resultado.toString();
     }
 }
